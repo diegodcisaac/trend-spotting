@@ -4,13 +4,15 @@
 
 A skill for AI agents (Claude Code, Claude, and others that support the [Agent Skills](https://agentskills.io) format), made for communication strategists and planners.
 
+A skill is a folder of instructions that the agent reads when the subject calls for it, and that teaches it a working method.
+
 [Versão em português](README.md)
 
 > **Language note.** The skill is written in Brazilian Portuguese, and so are its outputs by default. The agent will follow it in any language, but the instructions and the example are in Portuguese.
 
 ## What it does
 
-Trend reports describe the environment and rarely give a brand something to say. This skill works in two modes. In cultural tension mode, it writes down what the whole category repeats, maps what changed in people's lives, names the contradiction they live, and delivers tensions in the form "X, but Y", each tested against five criteria and three traps. In scanning mode, it tracks emerging signals with STEEP, PESTEL or TAPESTRY and classifies each trend by maturity, signal strength, impact and horizon.
+Trend reports describe the environment and rarely give a brand something to say. This skill separates the two, each in its own mode. In cultural tension mode, it writes down what the whole category repeats, maps what changed in people's lives, names the contradiction they live, and delivers tensions in the form "X, but Y", each tested against five criteria and three traps. In scanning mode, it tracks emerging signals with the STEEP, PESTEL or TAPESTRY environment analysis frameworks and classifies each trend by maturity, signal strength, impact and horizon.
 
 Read the full skill in [`skills/trend-spotting/SKILL.md`](skills/trend-spotting/SKILL.md), and a complete output for a fictional brand in [the example](skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md).
 

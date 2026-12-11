@@ -4,14 +4,16 @@
 
 Uma skill para agentes de IA (Claude Code, Claude e outros compatíveis com o formato [Agent Skills](https://agentskills.io)), feita para quem trabalha com estratégia e planejamento de comunicação. Em português.
 
+Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
+
 [English version](README.en.md)
 
 ## O que esta skill faz
 
-Relatório de tendências descreve o ambiente. Raramente dá à marca algo a dizer. Esta skill separa as duas coisas e trabalha em dois modos:
+Relatório de tendências descreve o ambiente e raramente dá à marca algo a dizer. Esta skill separa as duas coisas, cada uma em um modo de uso:
 
 - **Tensão cultural:** escreve o que a categoria inteira repete, levanta o que mudou na vida do público, dá nome à contradição que ele vive e entrega tensões no formato "X, mas Y". Cada tensão passa por cinco critérios e três testes de armadilha (rasa, apropriativa, saturada).
-- **Varredura:** rastreia sinais emergentes com STEEP, PESTEL ou TAPESTRY, e classifica cada tendência por maturidade, força do sinal, impacto e horizonte.
+- **Varredura:** rastreia sinais emergentes com os roteiros de análise de ambiente STEEP, PESTEL ou TAPESTRY, e classifica cada tendência por maturidade, força do sinal, impacto e horizonte.
 
 Tudo o que a skill afirma sobre o mundo leva fonte e data. Sem ferramenta de busca, ela trabalha com o material que você der e marca o resto como hipótese.
 
@@ -19,7 +21,7 @@ Leia a skill inteira em [`skills/trend-spotting/SKILL.md`](skills/trend-spotting
 
 ## Veja funcionando
 
-A leitura cultural da **Quintal**, uma assinatura fictícia de refeições congeladas: a ortodoxia da categoria em uma frase, três rupturas, três tensões testadas e uma aprovada.
+A leitura cultural da **Quintal**, uma assinatura fictícia de refeições congeladas: o que a categoria repete em uma frase, três mudanças na vida do público, três tensões testadas e uma aprovada.
 
 [Abrir o exemplo](skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md)
 
@@ -60,7 +62,7 @@ Fale normalmente. A skill entra quando o assunto pede:
 ## O que esta skill não faz
 
 - **Não inventa evidência.** Sem busca, marca como hipótese o que vier só de conhecimento geral.
-- **Não entrega lista de tendências quando o pedido era tensão.** Documento que só lista tendências não passa na conferência de saída.
+- **Não entrega lista de tendências quando o pedido era tensão.** Documento que só lista tendências não é aceito como entrega pela própria skill.
 - **Não escreve insight nem campanha.** Para na tensão aprovada.
 
 ## Faz parte de um pacote
