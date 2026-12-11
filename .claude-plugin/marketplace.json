@@ -1,0 +1,33 @@
+{
+  "name": "trend-spotting",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Leitura cultural e varredura de tendências para planejamento de comunicação: tensões no formato \"X, mas Y\" com evidência, ou radar com STEEP, PESTEL e TAPESTRY.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "trend-spotting",
+      "source": "./",
+      "description": "Leitura cultural e varredura de tendências para planejamento de comunicação: tensões no formato \"X, mas Y\" com evidência, ou radar com STEEP, PESTEL e TAPESTRY.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "estrategia",
+        "planejamento",
+        "tendencias",
+        "cultura",
+        "foresight",
+        "strategy",
+        "trends"
+      ]
+    }
+  ]
+}
