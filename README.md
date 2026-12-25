@@ -2,87 +2,86 @@
 
 # Trend Spotting
 
-**Leitura cultural e varredura de tendências que terminam em algo que a marca pode dizer, com fonte e data.**
-
-Uma skill para agentes de IA (Claude Code, Claude e outros compatíveis com o formato [Agent Skills](https://agentskills.io)), feita para quem trabalha com estratégia e planejamento de comunicação. Em português.
-
-Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
+**Vale entrar nessa trend? Descubra com a IA o que está mudando na vida das pessoas e o que disso serve para a sua marca.**
 
 [English version](README.en.md)
 
-## O que esta skill faz
-
-Relatório de tendências descreve o ambiente e raramente dá à marca algo a dizer. Esta skill separa as duas coisas, cada uma em um modo de uso:
-
-- **Tensão cultural:** escreve o que a categoria inteira repete, levanta o que mudou na vida do público, dá nome à contradição que ele vive e entrega tensões no formato "X, mas Y". Cada tensão passa por cinco critérios e três testes de armadilha (rasa, apropriativa, saturada).
-- **Varredura:** rastreia sinais emergentes com os roteiros de análise de ambiente STEEP, PESTEL ou TAPESTRY, e classifica cada tendência por maturidade, força do sinal, impacto e horizonte.
-
-Tudo o que a skill afirma sobre o mundo leva fonte e data. Sem ferramenta de busca, ela trabalha com o material que você der e marca o resto como hipótese.
-
-Leia a skill inteira em [`skills/trend-spotting/SKILL.md`](skills/trend-spotting/SKILL.md).
+Tendência não falta. O difícil é saber qual delas tem a ver com você. Com esta skill, a IA pesquisa, separa o que é moda passageira do que mudou de verdade e sugere o que fazer. Você decide.
 
 ## Veja funcionando
 
-A leitura cultural da **Quintal**, uma assinatura fictícia de refeições congeladas: o que a categoria repete em uma frase, três mudanças na vida do público, três tensões testadas e uma aprovada.
+O dono de um pet shop de bairro pergunta se deve fazer o vídeo do cachorro "dando entrevista". O caso é inventado.
 
-[Abrir o exemplo](skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md)
+> **IA:** O que os seus clientes mais pedem ou comentam quando deixam o cachorro aí?
+>
+> **Ele:** Foto. Todo dia alguém me manda mensagem, "e aí, como ele está?".
 
-A Quintal não existe. Todos os números, falas e concorrentes do caso foram inventados.
+A sugestão foi deixar a piada de lado e mandar um "boletim do dia" de cada cachorro depois do banho. [Leia a resposta inteira](skills/trend-spotting/exemplos/petshop-trend.md).
+
+## Experimente
+
+Copie um destes e complete com o seu assunto:
+
+- "Vale a pena a minha marca entrar nessa trend?"
+- "Todo mundo do meu mercado fala igual. O que eu posso dizer de diferente?"
+- "O que está mudando no meu setor e o que eu faço com isso?"
+
+## O que você recebe
+
+| Sua pergunta | Resposta |
+| --- | --- |
+| Entro nessa trend? | Entrar, adaptar ou deixar passar, com o motivo e uma ideia para testar |
+| O que eu digo de diferente? | O que o mercado repete e uma contradição que o seu público vive, com a prova. Veja um [exemplo completo](skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md), de uma marca inventada |
+| O que vai mudar? | De três a cinco mudanças em ordem de prioridade, e o que fazer agora |
+
+Em todas, a IA mostra a fonte, a data e o que ainda é suposição.
+
+## O que ela não faz
+
+- **Não inventa dado.** Sem acesso à busca, trabalha com o que você enviar e marca o resto como "a verificar".
+- **Não adivinha o futuro.** Previsão vem marcada como suposição.
+- **Não escreve a campanha.** Ela para na sugestão do que dizer.
 
 ## Instalação
 
-### Claude Code
+### No aplicativo Claude, sem terminal
+
+1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
+2. Abra a pasta `skills` e compacte a pasta `trend-spotting` que está dentro dela.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Abra uma conversa e faça a sua pergunta.
+
+A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### No Claude Code
 
 ```
 /plugin marketplace add diegodcisaac/trend-spotting
 /plugin install trend-spotting@trend-spotting
 ```
 
-### Qualquer agente compatível, com `npx skills`
+### Em outros agentes, com terminal
 
 ```bash
-npx skills add diegodcisaac/trend-spotting
+npx skills add diegodcisaac/trend-spotting -g
 ```
 
-### Manual
-
-```bash
-git clone https://github.com/diegodcisaac/trend-spotting.git
-cp -R trend-spotting/skills/trend-spotting ~/.claude/skills/
-```
-
-No aplicativo Claude, compacte a pasta `skills/trend-spotting` em um arquivo `.zip` (a pasta inteira, e não só os arquivos de dentro) e envie como skill personalizada. O caminho do menu muda conforme a versão: veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
-
-## Como usar
-
-Fale normalmente. A skill entra quando o assunto pede:
-
-- "Faça a leitura cultural desta categoria e me traga as tensões."
-- "O que os líderes desta categoria estão repetindo?"
-- "Mapeie as tendências que afetam este setor nos próximos três anos."
-
-## O que esta skill não faz
-
-- **Não inventa evidência.** Sem busca, marca como hipótese o que vier só de conhecimento geral.
-- **Não entrega lista de tendências quando o pedido era tensão.** Documento que só lista tendências não é aceito como entrega pela própria skill.
-- **Não escreve insight nem campanha.** Para na tensão aprovada.
+Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para todos os seus projetos.
 
 ## Faz parte de um pacote
 
-Esta skill é uma das quatro do pacote [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), que vai do briefing ao insight: `problem-framing`, `trend-spotting`, `tension-mining` e `four-points`. Ela funciona sozinha. Com o pacote, cada skill lê o documento da anterior.
+Esta skill também vem no [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), com outras três que ajudam a ir do problema à estratégia. Se você instalar o pacote, não precisa deste repositório.
 
-Se você instalar o pacote, não precisa deste repositório: a skill já vem nele, igual.
-
-Este repositório é uma cópia gerada a partir do pacote. Correções e sugestões entram por lá: [abra uma issue no pacote](https://github.com/diegodcisaac/estrategia-skills/issues).
+Correções e sugestões entram [pelo pacote](https://github.com/diegodcisaac/estrategia-skills/issues), porque esta é uma cópia.
 
 ## Créditos
 
-A lista do que é de cada autor e do que é formulação própria está em [CREDITOS.md](CREDITOS.md).
+A leitura cultural parte de ideias de Douglas Holt e Douglas Cameron. O que é de cada autor está em [CREDITOS.md](CREDITOS.md).
 
 ## Autor
 
-Feito por [Diego Isaac](https://github.com/diegodcisaac), estrategista de comunicação.
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
 
 ## Licença
 
-[MIT](LICENSE). Use, adapte e distribua, mantendo o aviso de autoria.
+[MIT](LICENSE).

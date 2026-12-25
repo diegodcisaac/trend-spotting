@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Leitura cultural e varredura de tendências para planejamento de comunicação: tensões no formato \"X, mas Y\" com evidência, ou radar com STEEP, PESTEL e TAPESTRY.",
-    "version": "0.2.0"
+    "description": "Entenda o que está mudando na vida das pessoas e o que isso quer dizer para a sua marca, com fonte e data.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "trend-spotting",
       "source": "./",
-      "description": "Leitura cultural e varredura de tendências para planejamento de comunicação: tensões no formato \"X, mas Y\" com evidência, ou radar com STEEP, PESTEL e TAPESTRY.",
-      "version": "0.2.0",
+      "description": "Entenda o que está mudando na vida das pessoas e o que isso quer dizer para a sua marca, com fonte e data.",
+      "version": "0.3.0",
       "author": {
         "name": "Diego Isaac"
       },

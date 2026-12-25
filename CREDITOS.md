@@ -7,7 +7,7 @@ Esta skill aplica métodos e conceitos de outras pessoas. Esta página diz o que
 **De quem é:** Douglas Holt, em parte com Douglas Cameron.
 **O que é deles:** os conceitos de ortodoxia da categoria, ruptura social, matéria-prima cultural (subculturas, movimentos e mitos de mídia) e culturas de multidão (*crowdcultures*).
 **Onde ler:** Douglas Holt, *How Brands Become Icons* (Harvard Business School Press, 2004). Douglas Holt e Douglas Cameron, *Cultural Strategy* (Oxford University Press, 2010). Douglas Holt, [Branding in the Age of Social Media](https://hbr.org/2016/03/branding-in-the-age-of-social-media) (Harvard Business Review, março de 2016).
-**O que é formulação desta skill:** o método em seis passos, os cinco critérios de tensão boa, os três testes de armadilha (raso, apropriativo, saturado) e o formato "X, mas Y". Os autores não propuseram essa estrutura.
+**O que é formulação desta skill:** o passo a passo, as seis perguntas para examinar uma tensão e o formato "X, mas Y". Os autores não propuseram essa estrutura.
 
 ## Frameworks de macroambiente
 

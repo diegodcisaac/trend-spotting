@@ -1,40 +1,42 @@
 # Trend Spotting
 
-**Cultural reading and trend scanning that end in something the brand can say, with source and date.**
-
-A skill for AI agents (Claude Code, Claude, and others that support the [Agent Skills](https://agentskills.io) format), made for communication strategists and planners.
-
-A skill is a folder of instructions that the agent reads when the subject calls for it, and that teaches it a working method.
+**Is that trend worth joining? Find out with your AI what is changing in people's lives and what your brand can use.**
 
 [Versão em português](README.md)
 
-> **Language note.** The skill is written in Brazilian Portuguese, and so are its outputs by default. The agent will follow it in any language, but the instructions and the example are in Portuguese.
+> **Language note.** The skill and its examples are written in Brazilian Portuguese.
 
 ## What it does
 
-Trend reports describe the environment and rarely give a brand something to say. This skill separates the two, each in its own mode. In cultural tension mode, it writes down what the whole category repeats, maps what changed in people's lives, names the contradiction they live, and delivers tensions in the form "X, but Y", each tested against five criteria and three traps. In scanning mode, it tracks emerging signals with the STEEP, PESTEL or TAPESTRY environment analysis frameworks and classifies each trend by maturity, signal strength, impact and horizon.
+The AI researches, separates a passing fad from a real change and suggests what to do. You decide. It answers three kinds of question:
 
-Read the full skill in [`skills/trend-spotting/SKILL.md`](skills/trend-spotting/SKILL.md), and a complete output for a fictional brand in [the example](skills/trend-spotting/exemplos/quintal-02-leitura-cultural.md).
+- **Should I join this trend?** Join, adapt or skip, with the reason.
+- **What can I say that others don't?** What the market repeats and a contradiction people live, with the proof.
+- **What is changing in my field?** Three to five changes in order of priority.
+
+Every answer shows the source, the date and what is still an assumption. See [a short invented case](skills/trend-spotting/exemplos/petshop-trend.md) (in Portuguese) or read [the skill](skills/trend-spotting/SKILL.md).
 
 ## Installation
 
-Claude Code:
+In Claude Code:
 
 ```
 /plugin marketplace add diegodcisaac/trend-spotting
 /plugin install trend-spotting@trend-spotting
 ```
 
-Any compatible agent:
+In other agents, with [Node.js](https://nodejs.org) 22.20 or newer:
 
 ```bash
-npx skills add diegodcisaac/trend-spotting
+npx skills add diegodcisaac/trend-spotting -g
 ```
+
+In the Claude app, compress the `skills/trend-spotting` folder and upload it. See the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ## Part of a package
 
-This skill is one of the four in [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills), which goes from brief to insight. It works on its own. If you install the package, you do not need this repository. This repository is a copy generated from the package, and fixes come in through [the package's issues](https://github.com/diegodcisaac/estrategia-skills/issues).
+This skill also comes with [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills). Please open issues and suggestions there, since this repository is a copy.
 
 ## Credits and license
 
-Credits are in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://github.com/diegodcisaac). [MIT](LICENSE).
+The cultural reading builds on ideas by Douglas Holt and Douglas Cameron. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
