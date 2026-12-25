@@ -1,3 +1,5 @@
+![trend-spotting](assets/banner.png)
+
 # Trend Spotting
 
 **Leitura cultural e varredura de tendências que terminam em algo que a marca pode dizer, com fonte e data.**
