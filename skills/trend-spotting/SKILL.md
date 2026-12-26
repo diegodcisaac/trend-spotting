@@ -1,219 +1,163 @@
 ---
 name: trend-spotting
 description: >-
-  Leitura cultural e varredura de tendências para planejamento de comunicação,
-  em dois modos. No modo tensão cultural, escreve a ortodoxia da categoria,
-  levanta as rupturas sociais, dá nome à contradição vivida pelo público e
-  entrega tensões no formato "X, mas Y", cada uma testada em cinco critérios e
-  três armadilhas. No modo varredura, rastreia sinais emergentes de cultura,
-  tecnologia, comportamento e mercado com STEEP, PESTEL ou TAPESTRY. Use quando
-  o pedido for "tensão cultural", "leitura cultural", "contradição do público",
-  "ortodoxia da categoria", "o que está em alta", "mapear tendências", "sinais
-  fracos", "análise de macroambiente" ou "foresight", e sempre que um plano ou
-  um insight precisar de base cultural com evidência.
+  Ajuda a entender o que está mudando na vida das pessoas e o que isso quer
+  dizer para uma marca. Três usos: decidir se vale entrar em uma tendência,
+  fazer a leitura cultural de um mercado e montar um radar de mudanças. Use
+  quando a pessoa perguntar "vale a pena entrar nessa trend?", "o que está em
+  alta no meu setor?", "todo mundo do meu mercado fala igual, o que eu digo?"
+  ou "o que muda para o meu negócio nos próximos anos?". Use também para
+  "tensão cultural", "leitura cultural", "contradição do público", "mapear
+  tendências", "sinais fracos", "análise de macroambiente", "foresight", STEEP,
+  PESTEL e TAPESTRY. Separa fato com fonte de suposição. Não escreve a
+  campanha.
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.2.0
+  version: 0.3.0
 ---
 
 # Trend Spotting
 
-Duas leituras do mundo ao redor da marca. A primeira procura a contradição que o público vive e que a categoria ignora. A segunda varre o ambiente atrás de mudanças antes de virarem consenso.
+Ajude a pessoa a olhar para fora: o que mudou na vida do público, o que o mercado repete e o que disso serve para a marca dela. Você pesquisa, organiza e sugere. A decisão é dela.
 
-## Tendência não é tensão
+## Como trabalhar
 
-Se a formulação cabe num gráfico de linha ao longo do tempo, é tendência ("cresce o consumo de proteína"). Se precisa de duas orações em oposição para ser dita, é candidata a tensão ("quer comer bem, mas janta em pé"). Tendência descreve o ambiente. Tensão dá à marca algo a dizer. Entregar tendência quando o pedido era tensão é o erro mais comum desta skill.
+- **Pesquise antes de afirmar.** Com busca disponível, cite fonte e data de tudo o que disser sobre o mundo. Sem busca, use o material da pessoa e marque o resto como **a verificar**.
+- **Não invente.** Nem número, nem fala, nem campanha de concorrente. O que falta fica escrito como falta.
+- **Um retrato não prova mudança.** "58% chegam tarde em casa" mostra como é hoje. Para dizer que aumentou, é preciso comparar com antes. Sem a comparação, a mudança é suposição.
+- **Muita gente falando não é muita gente fazendo.** Diga qual dos dois a fonte mostra.
+- **Pergunte pouco.** Uma pergunta por vez, e só o que a busca não responde: o que os clientes dizem, o que a marca já faz, até onde a pessoa quer ir.
+- **Use palavras comuns.** Se precisar de um termo técnico, explique na mesma frase.
 
-## Dois modos
+Se houver um documento com o problema já definido, como o `01-problema.md` da skill `problem-framing`, leia antes de começar.
 
-| Modo | Quando roda | O que entrega |
-|---|---|---|
-| **Tensão cultural** | Padrão quando o trabalho é de marca, campanha, posicionamento ou insight | Ortodoxia da categoria em uma frase, rupturas sociais com evidência, tensões "X, mas Y" com público nomeado |
-| **Varredura** | Quando o pedido é de horizonte longo, foresight, radar ou monitoramento periódico | Tendências classificadas por maturidade, força do sinal, impacto e horizonte |
+## Escolha o caminho
 
-Os dois se somam em trabalho profundo: a varredura levanta material e o modo tensão converte material em contradição utilizável. Se a etapa seguinte é mensagem ou insight, rodar só a varredura entrega um documento que ninguém consegue usar.
+| A pessoa quer saber | Caminho | O que recebe |
+| --- | --- | --- |
+| "Vale entrar nessa trend?" | **Resposta rápida** | Entrar, adaptar ou deixar passar, com o motivo |
+| "O que a minha marca pode dizer de diferente?" | **Leitura cultural** (modo tensão cultural) | O que o mercado repete e a contradição que o público vive |
+| "O que vai mudar no meu setor?" | **Radar** (modo varredura) | As mudanças que merecem atenção, em ordem de prioridade |
 
-## Sobre evidência
+Escolha pelo pedido e diga qual escolheu. Pergunte só se dois caminhos servirem igualmente.
 
-Tudo o que esta skill afirma sobre o mundo precisa de fonte. Com ferramenta de busca disponível, pesquise e cite fonte e data. Sem busca, trabalhe com o material que a pessoa fornecer e marque como **hipótese a verificar** tudo o que vier só de conhecimento geral. Nunca invente dado, fala de consumidor ou campanha de concorrente. Lacuna fica escrita como lacuna.
+## Resposta rápida
 
-Se existir um documento de enquadramento do problema (por exemplo `01-problema.md`, da skill `problem-framing`), leia antes de começar: a definição, o público e o problema humano orientam a leitura.
+Para uma trend, um formato, um assunto ou um produto em alta.
 
-## Modo tensão cultural
+1. **Entenda o que é.** Pesquise de onde veio, desde quando circula e quem participa.
+2. **Separe a moda da mudança.** A moda é a forma: um áudio, uma brincadeira, uma cor. A mudança é o que ela revela sobre a vida das pessoas. A forma passa rápido, e a mudança pode servir por muito tempo. Às vezes não há mudança nenhuma por trás.
+3. **Olhe para a marca.** O público dela está nisso? Ela tem algo verdadeiro para mostrar? Dá tempo de fazer antes de passar?
+4. **Veja o risco.** A trend usa música, imagem ou fala de alguém? Faz piada com um grupo? É a linguagem de uma comunidade da qual a marca não participa?
 
-Seis passos, na ordem. Pular o primeiro é o erro mais frequente, porque produz uma ideia que a categoria inteira já usa.
+Responda em poucas linhas:
 
-**Passo 1: escrever a ortodoxia da categoria.** Levante o que os três a cinco líderes vêm dizendo: promessa central, vocabulário, códigos visuais. Feche em uma frase, com os concorrentes citados. Sem essa frase não há como saber o que a marca estaria contrariando.
+```markdown
+**Minha sugestão:** entrar, adaptar ou deixar passar. O motivo em uma frase.
+**A moda:** o que é, com fonte e data.
+**A mudança por trás:** o que revela, ou "não encontrei".
+**Se for fazer:** uma ideia do que a marca pode mostrar de verdade.
+**O que não consegui verificar:** ...
+```
 
-**Passo 2: identificar as rupturas sociais que afetam o público.** Mudanças econômicas, tecnológicas, regulatórias ou demográficas que alteraram a vida concreta desse público nos últimos anos. Cada ruptura sai com evidência, fonte e data.
+## Leitura cultural
 
-**Passo 3: dar nome à contradição vivida.** A distância entre o ideal que o público defende e a realidade que ele enfrenta. Não confunda com insatisfação com o produto: dor de consumidor se resolve com produto melhor e, por isso, não sustenta marca.
+Procura uma contradição que o público vive e da qual o mercado não fala. É o que se chama de **tensão cultural**: "quer cuidar da família pela comida, mas só chega em casa na hora de servir".
 
-**Passo 4: verificar a matéria-prima disponível.** Que subcultura, movimento ou repertório de mídia já trabalha essa contradição e oferece linguagem utilizável. Sem matéria-prima, a tensão fica correta e muda.
+Tendência e tensão são coisas diferentes. Tendência é algo que cresce ou diminui: "aumenta o consumo de comida pronta". Tensão tem dois lados que puxam a mesma pessoa. A primeira explica o ambiente, e a segunda dá assunto à marca.
 
-**Passo 5: testar a autoridade cultural da marca.** Prática, história e custo já assumido no território, contra entrada por conveniência de calendário. Se reprovar, volte ao passo 3 ou assuma ambição menor e registre a decisão.
+### 1. O que o mercado repete
 
-**Passo 6: formular a tensão como "X, mas Y".** Uma frase, dois polos, público nomeado como sujeito. Exemplo de forma: "quer ser reconhecido pelo que entrega, mas é medido pelo que aparece".
+Veja o que três a cinco marcas fortes prometem, que palavras usam e que imagens mostram. Resuma em uma frase e cite as marcas. Diga também quem ou o que nunca aparece.
 
-### Cinco critérios de tensão boa
+### 2. O que mudou na vida do público
 
-Cada tensão candidata é avaliada nos cinco, e o resultado de cada um vai escrito na entrega. Um "não" tira a tensão da lista.
+Procure mudanças no trabalho, no dinheiro, na tecnologia, nas leis e na família. Cada uma leva fonte, data e o que a fonte mostra de fato.
 
-1. **Vivida pelo público:** há fala espontânea, comportamento observado ou conflito real, e não só relatório de tendência.
-2. **Não resolvida:** não existe resposta barata e socialmente disponível. Se existe, é problema com solução conhecida e a marca não tem o que dizer.
-3. **Ligada ao território da marca:** há prática ou história que dá direito de tratar do assunto.
-4. **Específica:** troque a marca e a categoria na frase. Se ela continua funcionando, a tensão é genérica.
-5. **Com duração além da campanha:** tensão amarrada a ciclo de notícia expira antes da veiculação.
+### 3. A contradição
 
-### Três testes de armadilha
+Compare o que essas pessoas gostariam de fazer com o que conseguem fazer. Escreva em uma frase, "quer X, mas Y", com gente de verdade como sujeito. "O mercado" e "a sociedade" não servem.
 
-Toda tensão que passou nos cinco critérios recebe classificação de risco, com o teste escrito ao lado.
+Uma reclamação do produto se resolve com um produto melhor. Registre e siga procurando.
 
-- **Raso.** Teste da troca: substitua a marca por um concorrente e a categoria por outra. Se a tensão sobrevive, é lugar-comum. Teste do custo: alguém perde alguma coisa quando a marca diz isso? Se ninguém perde nada, não é posição.
-- **Apropriativo.** Teste da conta: o que a marca pagou nesse território antes da campanha e o que vai continuar pagando quando a verba acabar. Teste do reconhecimento: a comunidade veria a marca como parte legítima da conversa ou como visitante?
-- **Saturado.** Teste da ortodoxia: liste as campanhas recentes dos líderes. Se duas ou mais já trabalham essa contradição, a oportunidade está fechada e o plano precisa de outra.
+### 4. Seis perguntas
 
-### Culturas de multidão
+Faça as seis para cada contradição e escreva a resposta com o motivo:
 
-Antes de fechar a leitura, identifique que comunidade em rede já ocupa o território da marca e o que ela defende. Isso orienta o papel do canal social no plano: marca sem posição declarada só consegue patrocinar o que a multidão já produz.
+1. **Alguém vive isso?** Há fala, comportamento ou decisão que mostre.
+2. **Continua sem solução fácil?** Se um produto ou um selo resolve, é outra coisa.
+3. **A marca tem o que mostrar?** Algo que ela já faz, e continuaria fazendo sem campanha. Se o assunto pertence a uma comunidade, ela seria bem recebida ou vista como visita?
+4. **É desta marca?** Troque o nome por um concorrente. Se a frase continua igual, é genérica.
+5. **O espaço está livre?** Se duas ou mais marcas fortes já falam disso, está ocupado.
+6. **Dura mais do que a campanha?** Assunto da semana passa antes de a campanha sair.
 
-O documento dá nome a pelo menos uma cultura de multidão relevante e ao que ela defende, ou declara que não encontrou nenhuma e com que busca chegou a essa conclusão.
+Aprove a que passar nas seis. Se nenhuma passar, diga qual chegou mais perto e o que faltou. Isso também é um resultado.
 
-### Conferência de saída do modo tensão
+### 5. Quem já conversa sobre isso
 
-Reprovou em qualquer linha, o documento volta.
+Procure as comunidades que tratam do assunto e o que elas defendem. A marca aprende a linguagem com elas e descobre se tem lugar na conversa. Se não achar nenhuma, diga onde procurou.
 
-- [ ] Ortodoxia da categoria escrita em uma frase, com concorrentes citados
-- [ ] Cada ruptura social com evidência, fonte e data
-- [ ] Ao menos uma tensão no formato "X, mas Y" com público nomeado
-- [ ] Cada tensão candidata com o resultado dos cinco critérios e a classificação de risco
-- [ ] Nenhuma tensão final com sujeito abstrato: mercado, categoria, sociedade e marca não são sujeito. Tensão sem gente identificável não sustenta história
-- [ ] Para cada tensão aprovada, a evidência anexada e o tipo dela: dado de decisão (mostra a tensão mudando escolha), dado de comportamento, ou fala
-- [ ] Documento que só lista tendências não passa
+### O que entregar
 
-### Entrega do modo tensão
+Na conversa, comece por isto:
 
-Modelo em `references/modelos-de-saida.md`, seção "Leitura cultural". Arquivo padrão do pacote: `02-leitura-cultural.md` na pasta do projeto. Na primeira menção, sigla vem com o nome completo.
+```markdown
+**O que o mercado repete:** uma frase, com as marcas.
+**O que o público vive:** "quer X, mas Y".
+**Por que serve para esta marca:** o que ela tem para mostrar.
+**A prova mais forte:** o fato, a fonte e a data.
+**O que ainda é suposição:** e como conferir.
+**Próximo passo:** um.
+```
 
-## Modo varredura
+Ofereça o documento completo quando o trabalho for para um cliente, uma equipe ou a próxima skill. Modelo em `references/modelos-de-saida.md`, arquivo `02-leitura-cultural.md`. Diga onde vai gravar.
 
-Para horizonte longo e leitura de ambiente. Roda sozinho quando o pedido é de foresight, radar ou monitoramento. Roda antes do modo tensão quando o trabalho pede varredura ampla.
+## Radar
 
-Cinco etapas:
+Para olhar um setor ou um período mais longo.
 
-1. **Escopo:** formular as perguntas e delimitar o que investigar
-2. **Framework:** escolher STEEP, PESTEL ou TAPESTRY
-3. **Coleta de sinais:** reunir evidências por mais de uma técnica
-4. **Análise de padrões:** identificar desvios, relações e força de cada sinal
-5. **Síntese:** causas, consequências e recomendações
+1. **Combine o recorte.** Setor, lugar, prazo e a decisão que o radar vai ajudar a tomar. Se a pessoa não souber, proponha um recorte e siga.
+2. **Procure por áreas.** Vida social, tecnologia, economia, meio ambiente, política e leis. Isso evita olhar só para o que já se conhece. Escolha o roteiro por conta própria e conte qual usou (`references/roteiros-de-busca.md`).
+3. **Junte sinais de tipos diferentes.** Números, notícias, conversas, comportamento. Um sinal visto em uma fonte só entra como "a acompanhar". Como procurar: `references/coleta-de-sinais.md`.
+4. **Procure o contrário.** Para cada mudança, busque o que mostra que ela não está acontecendo ou que perdeu força.
+5. **Classifique.**
+   - **Começando:** poucos casos, quase sempre em grupos pequenos.
+   - **Ganhando força:** aparece em lugares diferentes e cresce em mais de uma fonte.
+   - **Já é comum:** a maioria conhece ou faz.
+6. **Priorize pela decisão.** Fique com três a cinco mudanças. Para cada uma: o que muda, a prova, o que pode frear, o que significa para esta marca e o que fazer agora.
 
-### Etapa 1: escopo
+Previsão é sempre suposição. Diga o que faria você mudar de ideia.
 
-Combine antes de começar:
+Modelo em `references/modelos-de-saida.md`.
 
-- Que aspecto investigar (comportamento, tecnologia, valores, mercado)
-- Que prazo (curto, médio, longo)
-- Que nível (macrotendência, tendência do setor, microtendência)
-- Para que serve (estratégia, produto, comunicação, investimento)
+## Quando a pessoa quer parar
 
-Estágios de maturidade usados na classificação. As faixas são referência aproximada de adoção, e não medida:
+Entregue o que já encontrou, com as lacunas à vista, e diga qual busca faria mais diferença.
 
-- **Sinal fraco:** anomalias isoladas, pioneiros (abaixo de 1%)
-- **Emergente:** padrão identificável, nichos adotando (1% a 10%)
-- **Em crescimento:** adoção acelerando (10% a 50%)
-- **Estabelecida:** maioria (acima de 50%)
+## Antes de entregar
 
-### Etapa 2: framework
+- Todo fato tem fonte e data?
+- Alguma mudança está apoiada só em um retrato de hoje?
+- Está claro o que é suposição?
+- A resposta diz o que isso significa para esta marca, e não para qualquer uma?
+- Há uma sugestão clara, e não só uma lista?
 
-| Framework | Quando usar | Foco |
-|---|---|---|
-| **STEEP** | Varredura rápida e periódica | 5 dimensões clássicas de macroambiente |
-| **PESTEL** | Setor regulado, entrada em mercado novo | STEEP com a dimensão legal separada |
-| **TAPESTRY** | Quando tecnologia, confiança e ética pesam na análise | 7 áreas, com confiança e ética explícitas |
+## Com as outras skills do pacote
 
-Detalhe em `references/frameworks.md`.
+Esta skill funciona sozinha. Se as outras estiverem instaladas, sugira uma e espere a decisão:
 
-### Etapa 3: coleta de sinais
+- `problem-framing`: antes, quando o problema ainda está confuso.
+- `tension-mining`: depois, quando há entrevistas, avaliações ou dados para conferir a contradição.
+- `four-points`: depois, quando a contradição já tem prova e falta transformá-la em estratégia.
 
-Combine fontes de tipos diferentes. Um sinal visto em uma fonte só é anedota.
+Esta skill olha o mercado e a cultura de fora. A `tension-mining` olha o material do projeto por dentro.
 
-- **Quantitativas:** volume de busca, séries de venda, dados demográficos e econômicos
-- **Qualitativas:** escuta de conversas em redes, análise de mídia especializada, entrevistas, observação de pioneiros
+## Exemplos
 
-Onde procurar conforme a maturidade:
-
-| Maturidade | Onde aparece |
-|---|---|
-| Sinal fraco | Comunidades de nicho, publicações acadêmicas e patentes, startups e investimento de risco, subculturas |
-| Em consolidação | Mídia especializada, relatórios de setor, vozes influentes do setor, crescimento consistente de busca |
-| Estabelecida | Mídia de massa, grandes marcas adotando, vendas relevantes, regulação surgindo |
-
-Técnicas em `references/coleta-de-sinais.md`.
-
-### Etapa 4: análise de padrões
-
-1. Organize os sinais por dimensão do framework.
-2. Identifique desvios em relação ao que era norma.
-3. Relacione sinais de dimensões diferentes.
-4. Avalie a força de cada sinal:
-   - **Frequência:** quantas vezes aparece
-   - **Dispersão:** em quantas fontes e regiões
-   - **Consistência:** a história contada é a mesma
-   - **Impulso:** acelera, estável ou desacelera
-
-Priorize por impacto e probabilidade:
-
-| | Probabilidade baixa | Probabilidade alta |
-|---|---|---|
-| **Impacto alto** | Monitorar (surpresas possíveis) | Priorizar (tendências-chave) |
-| **Impacto baixo** | Observar (ruído) | Acompanhar (secundárias) |
-
-### Etapa 5: síntese
-
-Para cada tendência priorizada:
-
-1. **Síntese:** o que muda, de quê para quê
-2. **Evidências:** dados e sinais, com fonte e data
-3. **Impulsionadores:** o que empurra a mudança
-4. **Freios:** barreiras e forças contrárias
-5. **Horizonte:** quando deve chegar a cada estágio
-6. **Implicações:** para este negócio ou setor
-7. **Recomendações:** o que fazer com isso
-
-Modelos em `references/modelos-de-saida.md`.
-
-### Conferência de saída do modo varredura
-
-- [ ] Escopo definido com a pessoa
-- [ ] Framework escolhido e justificado
-- [ ] Mais de um tipo de fonte por tendência
-- [ ] Força de cada sinal avaliada
-- [ ] Contrassinais registrados
-- [ ] Implicações específicas para o contexto, e não genéricas
-- [ ] Modismo separado de tendência, e tendência separada de tensão
-
-Sinais de análise fraca: fonte única, generalização a partir de caso isolado, contrassinais ignorados, contexto geográfico ou cultural desconsiderado.
-
-## Trabalhando com as outras skills do pacote
-
-Esta skill funciona sozinha. Com o pacote completo:
-
-- **Antes:** `problem-framing` entrega a definição do problema e o problema humano (`01-problema.md`).
-- **Depois:** `tension-mining` recebe a leitura cultural (`02-leitura-cultural.md`) como matéria-prima, junto com a pesquisa e os dados do projeto. Ela pesa cada tensão pela evidência, confere se a tensão cultural muda escolha dentro da categoria e entrega o inventário (`03-tensoes.md`).
-- **No fim:** `four-points` transforma tensão com evidência em insight. Ela aceita a leitura cultural direto, quando não há mais material a minerar, e exige evidência anexada a cada tensão. Por isso a conferência de saída do modo tensão pede o tipo de evidência.
-
-A diferença entre as duas skills que falam de tensão: esta lê a categoria e a cultura de fora para dentro e testa se a marca tem direito ao território. A `tension-mining` parte do material do projeto (entrevistas, dados, avaliações) e mede o peso de cada tensão na decisão.
-
-Sugira o próximo passo com uma frase de justificativa. Não invoque.
-
-## Referências
-
-- `references/frameworks.md`: STEEP, PESTEL e TAPESTRY
-- `references/coleta-de-sinais.md`: técnicas de coleta
-- `references/modelos-de-saida.md`: leitura cultural, ficha de tendência, relatório de varredura
-- `exemplos/quintal-02-leitura-cultural.md`: exemplo completo de saída, com marca fictícia
+- `exemplos/petshop-trend.md`: resposta rápida, para quem cuida do próprio negócio
+- `exemplos/quintal-02-leitura-cultural.md`: leitura cultural completa
 
 ## Créditos
 
-Os conceitos de ortodoxia da categoria, ruptura social, matéria-prima cultural e culturas de multidão (*crowdcultures*) vêm do trabalho de Douglas Holt, em parte com Douglas Cameron: *How Brands Become Icons* (Holt, 2004), *Cultural Strategy* (Holt e Cameron, 2010) e o artigo [Branding in the Age of Social Media](https://hbr.org/2016/03/branding-in-the-age-of-social-media) (Holt, Harvard Business Review, 2016). O método em seis passos, os cinco critérios, os três testes de armadilha e o formato "X, mas Y" são formulação desta skill. Os autores não propuseram essa estrutura. TAPESTRY é um framework da Gartner. STEEP e PESTEL são de uso corrente em análise de macroambiente.
+As ideias de ver o que a categoria repete, procurar as mudanças sociais que abrem espaço e aprender com as comunidades vêm de Douglas Holt, em parte com Douglas Cameron: *How Brands Become Icons* (2004), *Cultural Strategy* (2010) e [Branding in the Age of Social Media](https://hbr.org/2016/03/branding-in-the-age-of-social-media) (2016). As seis perguntas e o formato "quer X, mas Y" são desta skill. TAPESTRY é da Gartner. STEEP e PESTEL são de uso corrente.

@@ -1,230 +1,97 @@
-# Modelos de saída
+# Modelos
 
-1. Leitura cultural (modo tensão cultural)
-2. Ficha de tendência (modo varredura)
-3. Relatório de varredura (modo varredura)
-4. Resumo para liderança (modo varredura)
-
-Todos são markdown simples. Campo sem informação fica escrito como "lacuna: [o que falta e como obter]".
-
----
+Preencha só o que tiver conteúdo. O que falta entra em "O que falta conferir".
 
 ## 1. Leitura cultural
 
-Saída do modo tensão cultural. Arquivo padrão do pacote: `02-leitura-cultural.md`.
+Arquivo `02-leitura-cultural.md`.
 
 ```markdown
 # Leitura cultural: [marca]
 
-## Identificação
-- Marca e território: [marca, categoria, recorte geográfico]
-- Públicos considerados: [...]
-- Período de aplicação: [...]
-- Data: [AAAA-MM-DD]
-- Problema de partida: [a definição em uma frase, se houver enquadramento]
+**Marca e mercado:** [...]
+**Público:** [...]
+**Data:** [AAAA-MM-DD]
+**Problema de partida:** [uma frase, se houver]
 
-## Ortodoxia da categoria
-**Em uma frase:** [a convenção que as marcas líderes repetem]
+## Em resumo
+- O que o mercado repete: [...]
+- O que o público vive: "quer X, mas Y"
+- O que a marca tem para mostrar: [...]
+- O que ainda é suposição: [...]
 
-| Marca lida | Campanha ou peça observada | Promessa |
+## O que o mercado repete
+[Uma frase, com as marcas.]
+
+| Marca | O que foi visto, com data | Promessa |
 |---|---|---|
-| [...] | [...] | [...] |
 
-- Vocabulário recorrente: [...]
-- Códigos visuais recorrentes: [...]
+Palavras e imagens que se repetem: [...]
+Quem ou o que não aparece: [...]
 
-## Rupturas sociais
-**R1. [nome da ruptura]**
-- O que mudou na vida concreta do público: [...]
-- Evidência: [dado ou observação] | Fonte: [...] | Data: [AAAA-MM]
+## O que mudou na vida do público
+**R1. [nome]**
+- O que mudou: [...]
+- O que a fonte mostra: [dado], [fonte], [data] ([como é hoje | que mudou])
 
-**R2. [nome da ruptura]**
-[mesma estrutura]
+## Contradições examinadas
+### T1. "Quer X, mas Y"
+- Quem vive: [...]
+- Prova: [...] | Tipo: [decisão | comportamento | fala] | Fonte e data: [...]
 
-## Contradição vivida
-- Ideal que o público defende: [...]
-- Realidade que enfrenta: [...]
-
-## Tensões candidatas
-
-### T1. "[X], mas [Y]"
-- Público que vive (sujeito): [gente concreta, nomeada]
-- Matéria-prima disponível: [subcultura, movimento ou repertório de mídia]
-- Autoridade cultural da marca: [prática, história, custo já assumido]
-- Evidência: [dado ou fala literal] | Tipo: [decisão | comportamento | fala] | Fonte: [...] | Data: [...]
-
-| Critério | Resultado | Base |
+| Pergunta | Resposta | Por quê |
 |---|---|---|
-| Vivida pelo público | [sim/não] | [fala, comportamento ou conflito] |
-| Não resolvida | [sim/não] | [por que não há saída barata] |
-| Ligada ao território | [sim/não] | [prática que dá direito de falar] |
-| Específica | [sim/não] | [resultado do teste da troca] |
-| Dura além da campanha | [sim/não] | [horizonte estimado] |
+| Alguém vive isso? | | |
+| Continua sem solução fácil? | | |
+| A marca tem o que mostrar? | | |
+| É desta marca? | | |
+| O espaço está livre? | | |
+| Dura mais do que a campanha? | | |
 
-| Risco | Resultado | Teste |
-|---|---|---|
-| Raso | [passou/reprovou] | [troca e custo] |
-| Apropriativo | [passou/reprovou] | [conta e reconhecimento] |
-| Saturado | [passou/reprovou] | [campanhas dos líderes listadas] |
+**Decisão:** [aprovada | fica de fora, porque...]
 
-**Decisão:** [entra | sai | volta ao passo 3]
-
-### T2. "[X], mas [Y]"
-[mesma estrutura]
-
-## Culturas de multidão
-- Comunidade que já ocupa o território: [...]
-- O que ela defende: [...]
-- O que isso muda no papel do canal social: [...]
+## Quem já conversa sobre isso
+[Comunidade, o que defende e o que a marca aprende com ela.]
 
 ## Tensões aprovadas
-1. "[X], mas [Y]" | público: [...] | evidência principal: [...] (tipo: [...])
+1. "Quer X, mas Y" | quem vive: [...] | prova principal: [...] (tipo: [...])
 
-## O que não entrou e por quê
-- [tensão descartada] | reprovou em: [critério ou teste]
+## O que falta conferir
+- [...]
 
-## Tendências observadas que não viraram tensão
-- [tendência] | por que ficou como contexto: [...]
-
-## Lacunas
-- [o que não foi possível verificar e como obter]
-
-## Próximo passo sugerido
-[uma frase com justificativa]
+## Próximo passo
+[Um, com o motivo.]
 ```
 
-Conferência antes de entregar:
-
-- Ortodoxia em uma frase, com concorrentes citados
-- Cada ruptura com evidência, fonte e data
-- Ao menos uma tensão aprovada "X, mas Y", com público nomeado
-- Cada candidata com os cinco critérios e os três riscos
-- Nenhuma tensão final com sujeito abstrato
-- Evidência e tipo de evidência em cada tensão aprovada
-
----
-
-## 2. Ficha de tendência
+## 2. Radar
 
 ```markdown
-# Tendência: [nome descritivo]
+# Radar: [setor], [período]
 
-- Dimensão: [social | tecnológica | econômica | ambiental | política | legal | confiança e ética]
-- Data de identificação: [AAAA-MM-DD]
+**Para decidir:** [a decisão que o radar ajuda a tomar]
+**Áreas pesquisadas:** [roteiro usado]
 
-## Síntese
-[Duas ou três frases: o que muda, de quê para quê, e por que importa.]
+## Em resumo
+[Três a cinco frases. Comece pelo que fazer.]
 
-## Estágio
-[sinal fraco | emergente | em crescimento | estabelecida]
+## As mudanças que importam
+### 1. [nome em palavras comuns]
+- O que muda: de [...] para [...]
+- Fase: [começando | ganhando força | já é comum]
+- Prova: [dado, fonte, data]
+- O que aponta o contrário: [...]
+- O que significa para esta marca: [...]
+- O que fazer agora: [...]
+- O que me faria mudar de ideia: [...]
 
-## Força do sinal
-| Medida | Nível | Observação |
-|---|---|---|
-| Frequência | [baixa/média/alta] | [...] |
-| Dispersão | [baixa/média/alta] | [...] |
-| Consistência | [baixa/média/alta] | [...] |
-| Impulso | [desacelera/estável/acelera] | [...] |
+## A acompanhar
+- [sinal], [o que falta para confirmar]
 
-## Evidências
-- Quantitativas: [dado, fonte, data]
-- Qualitativas: [observação, fonte, data]
-- Contrassinais: [o que aponta na direção oposta]
-
-## Impulsionadores
-1. [...]
-
-## Freios
-1. [...]
-
-## Horizonte
-- Até 1 ano: [...]
-- 1 a 3 anos: [...]
-- 3 a 5 anos: [...]
-
-## Implicações para [contexto]
-- Oportunidades: [...]
-- Ameaças: [...]
-
-## Recomendações
-- Agir agora: [...]
-- Monitorar: [...]
-- Preparar: [...]
-
-## Fontes
-1. [...]
-```
-
----
-
-## 3. Relatório de varredura
-
-Para varredura periódica (mensal ou trimestral).
-
-```markdown
-# Varredura de tendências: [período]
-
-## Resumo
-[Três a cinco frases com os achados principais e o que mudou desde a última varredura.]
-
-## Destaques
-- Em aceleração: [tendência] | [o que mudou]
-- Sinais novos: [sinal] | [o que foi visto e onde]
-- Mudança de direção: [tendência] | [de quê para quê, e por quê]
-
-## Por dimensão
-### [dimensão]
-[Um ou dois parágrafos.]
-- Tendências-chave: [...]
-- Incertezas: [...]
-
-## Mapa de prioridade
-| Tendência | Impacto | Probabilidade | Horizonte | Ação |
-|---|---|---|---|---|
-| [...] | [alto/baixo] | [alta/baixa] | [...] | [priorizar/acompanhar/monitorar/observar] |
-
-## Implicações e recomendações
-1. [...]
-
-## Lacunas e próximos pontos de atenção
+## O que ficou de fora, e por quê
 - [...]
 
 ## Fontes
 1. [...]
 ```
 
----
-
-## 4. Resumo para liderança
-
-```markdown
-# [Tema]: resumo de tendências | [data]
-
-**Em uma frase:** [a mensagem principal]
-
-**O que está acontecendo:** [um parágrafo]
-
-**Por que importa para nós:** [um parágrafo]
-
-**Evidências:**
-- [dado ou fato, com fonte]
-
-**Oportunidade principal:** [...]
-**Risco principal:** [...]
-
-**O que fazer:**
-1. [ação concreta]
-
-**Quando:** [prazo de ação e o que esperar]
-```
-
----
-
-## Boas práticas
-
-1. Melhor ser claro sobre poucas tendências do que vago sobre muitas.
-2. Evidência antes de opinião.
-3. Toda entrega leva a uma decisão.
-4. O que não se sabe fica escrito.
-
-Erros comuns: listar sem priorizar, descrever sem dizer a implicação, usar jargão sem definir, ignorar contrassinais, apresentar modismo como mudança estrutural.
+Na edição seguinte do mesmo radar, comece pelo que mudou desde a anterior, inclusive as previsões que não se confirmaram.
