@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Trend Spotting and the line: Your AI separates a passing fad from a real change in people’s lives. On the right, Chocolat the bear at work">
+</picture>
+
 # Trend Spotting
 
 **Is that trend worth joining? Find out with your AI what is changing in people's lives and what your brand can use.**
@@ -7,6 +12,8 @@
 > **Language note.** The skill and its examples are written in Brazilian Portuguese.
 
 ## What it does
+
+![Chocolat waters a young tree while colorful balloons float away](assets/chocolat-cena.jpg)
 
 The AI researches, separates a passing fad from a real change and suggests what to do. You decide. It answers three kinds of question:
 
@@ -39,4 +46,4 @@ This skill also comes with [Estratégia Skills](https://github.com/diegodcisaac/
 
 ## Credits and license
 
-The cultural reading builds on ideas by Douglas Holt and Douglas Cameron. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+The cultural reading builds on ideas by Douglas Holt and Douglas Cameron. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE).

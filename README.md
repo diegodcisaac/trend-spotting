@@ -1,4 +1,7 @@
-![trend-spotting](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Trend Spotting e a frase: A IA separa a moda passageira do que mudou de verdade na vida das pessoas. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Trend Spotting
 
@@ -27,6 +30,8 @@ Copie um destes e complete com o seu assunto:
 - "O que está mudando no meu setor e o que eu faço com isso?"
 
 ## O que você recebe
+
+![Chocolat rega uma árvore pequena enquanto balões coloridos vão embora](assets/chocolat-cena.jpg)
 
 | Sua pergunta | Resposta |
 | --- | --- |
@@ -80,7 +85,9 @@ A leitura cultural parte de ideias de Douglas Holt e Douglas Cameron. O que é d
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
