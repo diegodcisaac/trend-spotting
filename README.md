@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Trend Spotting e a frase: A IA separa a moda passageira do que mudou de verdade na vida das pessoas. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Trend Spotting e a frase: A IA diferencia a moda passageira da mudança cultural e recomenda o que fazer. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Trend Spotting
