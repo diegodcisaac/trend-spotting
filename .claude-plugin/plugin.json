@@ -1,7 +1,7 @@
 {
   "name": "trend-spotting",
-  "description": "Entenda o que está mudando na vida das pessoas e o que isso quer dizer para a sua marca, com fonte e data.",
-  "version": "0.3.0",
+  "description": "Diferencie uma moda passageira de uma mudança cultural e decida se a sua marca deve participar, adaptar ou deixar passar, com fonte e data.",
+  "version": "0.3.1",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"

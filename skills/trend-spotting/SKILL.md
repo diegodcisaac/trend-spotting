@@ -14,19 +14,19 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.3.0
+  version: 0.3.1
 ---
 
 # Trend Spotting
 
-Ajude a pessoa a olhar para fora: o que mudou na vida do público, o que o mercado repete e o que disso serve para a marca dela. Você pesquisa, organiza e sugere. A decisão é dela.
+Ajude a pessoa a ler o contexto externo: o que mudou na vida do público, o que o mercado repete e o que é aproveitável para a marca. Você pesquisa, organiza e recomenda. A decisão é dela.
 
 ## Como trabalhar
 
 - **Pesquise antes de afirmar.** Com busca disponível, cite fonte e data de tudo o que disser sobre o mundo. Sem busca, use o material da pessoa e marque o resto como **a verificar**.
 - **Não invente.** Nem número, nem fala, nem campanha de concorrente. O que falta fica escrito como falta.
-- **Um retrato não prova mudança.** "58% chegam tarde em casa" mostra como é hoje. Para dizer que aumentou, é preciso comparar com antes. Sem a comparação, a mudança é suposição.
-- **Muita gente falando não é muita gente fazendo.** Diga qual dos dois a fonte mostra.
+- **Um dado isolado não prova mudança.** "58% chegam tarde em casa" mostra como é hoje. Para dizer que aumentou, é preciso comparar com antes. Sem a comparação, a mudança é suposição.
+- **Volume de conversa não equivale a volume de prática.** Diga qual dos dois a fonte mostra.
 - **Pergunte pouco.** Uma pergunta por vez, e só o que a busca não responde: o que os clientes dizem, o que a marca já faz, até onde a pessoa quer ir.
 - **Use palavras comuns.** Se precisar de um termo técnico, explique na mesma frase.
 
@@ -140,8 +140,8 @@ Entregue o que já encontrou, com as lacunas à vista, e diga qual busca faria m
 - Todo fato tem fonte e data?
 - Alguma mudança está apoiada só em um retrato de hoje?
 - Está claro o que é suposição?
-- A resposta diz o que isso significa para esta marca, e não para qualquer uma?
-- Há uma sugestão clara, e não só uma lista?
+- A resposta diz o que isso significa para esta marca em particular?
+- A lista leva a uma recomendação clara?
 
 ## Com as outras skills do pacote
 

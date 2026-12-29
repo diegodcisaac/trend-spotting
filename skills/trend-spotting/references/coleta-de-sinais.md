@@ -16,7 +16,7 @@ Um sinal é algo que se pode ver, contar ou citar. Junte pelo menos dois tipos d
 
 ## Como ler
 
-- **Compare períodos iguais.** Dezembro com dezembro, e não com novembro.
+- **Compare períodos iguais.** Compare dezembro com dezembro, e não com novembro.
 - **Veja a escala.** Ferramentas de busca costumam mostrar interesse relativo, em que o pico vale 100. Não é o número de buscas.
 - **Desconfie do salto.** Uma notícia ou um vídeo pode explicar um pico de uma semana.
 - **Veja quem respondeu.** Anote quantas pessoas, quem são, onde e quando.

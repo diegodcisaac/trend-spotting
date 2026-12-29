@@ -1,6 +1,6 @@
 # Créditos
 
-Esta skill aplica métodos e conceitos de outras pessoas. Esta página diz o que é de quem. Os métodos estão descritos com palavras próprias, e a recomendação é sempre ler a fonte.
+Esta skill aplica métodos e conceitos de outras pessoas. Esta página registra a autoria de cada ideia e método. Os métodos estão descritos com palavras próprias, e recomendamos a leitura das fontes.
 
 ## Estratégia cultural
 
@@ -18,6 +18,6 @@ Esta skill aplica métodos e conceitos de outras pessoas. Esta página diz o que
 
 O formato segue a especificação [Agent Skills](https://agentskills.io).
 
-## Viu algo errado?
+## Correções
 
-Se você é autor de um dos métodos citados, ou conhece a fonte melhor do que esta página, [abra uma issue no pacote](https://github.com/diegodcisaac/estrategia-skills/issues). Crédito errado é erro, e será corrigido.
+Se você é autor de um dos métodos citados ou identificou um erro de atribuição, [abra uma issue no pacote](https://github.com/diegodcisaac/estrategia-skills/issues).
